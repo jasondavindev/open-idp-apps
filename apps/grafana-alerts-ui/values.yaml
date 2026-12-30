@@ -1,7 +1,7 @@
 global:
   image:
     repository: jasoncarneiro/grafana-alerts-ui
-    tag: latest
+    tag: a2d82668cbb676af8e6bb29e84cd19bc5a3218d6
 web:
   route:
     host: k8s.com
