@@ -1,0 +1,10 @@
+global:
+  image:
+    repository: jasoncarneiro/grafana-alerts-ui
+    tag: latest
+web:
+  route:
+    host: k8s.com
+    pathPrefix: /alerts
+  port: 8080
+  pdb: {}
